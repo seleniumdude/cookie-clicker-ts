@@ -4,7 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "cucumber-js"
+    "test": "cucumber-js",
+    "test:ci": "cucumber-js --retry 2 --format progress --format html:reports/cucumber-report.html"
   },
   "keywords": [],
   "author": "",
